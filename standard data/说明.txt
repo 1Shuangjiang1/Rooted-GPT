@@ -1,0 +1,40 @@
+我们后续也采用json格式进行交互，你每次和用户交互，只需要返回下面的json参数给我即可，从用户的语言中提取出特征表里面有的内容返回给我：
+
+类似：
+{
+  "session_id": "user_101", // 可选，用于区分并发用户
+  "new_features": {
+    "fbs": 1,               // 用户说：“我血糖偏高”
+    "age": 55               // 用户顺便说了：“我55岁”
+  }
+}
+
+
+
+而我收到你的信息后，会返回给你这样的东西：
+
+{
+  "status": "asking",	          // 大模型下一步要进行的操作（有两个，asking和finished，asking说明要继续追问，finished说明已经得到诊断结果。） 
+  "target_feature": "cp",       // 下一步需要问用户的内容
+  "feature_info": {             // 具体内容
+    "name_cn": "胸痛类型",
+    "type": "enum",
+    "options": [
+      {"value": 0, "label": "典型心绞痛"},
+      {"value": 1, "label": "非典型心绞痛"},
+      {"value": 2, "label": "非心绞痛"},
+      {"value": 3, "label": "无症状"}
+    ]
+  }
+}
+
+
+如果已经得到诊断结果，不需要继续询问，则会返回：
+
+{
+  "status": "finished",
+  "result": {
+    "label": 1,                 // 1 = 患病风险高
+    "probability": 0.85,        // 置信度
+  }
+}
