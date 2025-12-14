@@ -1,0 +1,126 @@
+{
+  "data_name": "Heart_Disease_dataset",
+  "version": "1.0.0",
+  "features": [
+    {
+      "key": "age",
+      "name_cn": "年龄",
+      "type": "integer",
+      "min": 0,
+      "max": 120,
+      "description": "患者的实际年龄"
+    },
+    {
+      "key": "sex",
+      "name_cn": "性别",
+      "type": "enum",
+      "options": [
+        {"value": 1, "label": "Male"},
+        {"value": 0, "label": "Female"}
+      ]
+    },
+    {
+      "key": "cp",
+      "name_cn": "胸痛类型",
+      "type": "enum",
+      "options": [
+        {"value": 0, "label": "Typical Angina (典型心绞痛)"},
+        {"value": 1, "label": "Atypical Angina (非典型心绞痛)"},
+        {"value": 2, "label": "Non-anginal Pain (非心绞痛痛感)"},
+        {"value": 3, "label": "Asymptomatic (无症状)"}
+      ],
+      "description": "胸痛的临床分类，反映心脏供血情况"
+    },
+    {
+      "key": "trestbps",
+      "name_cn": "静息血压",
+      "type": "integer",
+      "min": 50,
+      "max": 250,
+      "unit": "mm Hg"
+    },
+    {
+      "key": "chol",
+      "name_cn": "血清胆固醇",
+      "type": "integer",
+      "min": 100,
+      "max": 600,
+      "unit": "mg/dl"
+    },
+    {
+      "key": "fbs",
+      "name_cn": "空腹血糖是否偏高",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "description": "空腹血糖 > 120 mg/dl 为真"
+    },
+    {
+      "key": "restecg",
+      "name_cn": "静息心电图结果",
+      "type": "enum",
+      "options": [
+        {"value": 0, "label": "Normal"},
+        {"value": 1, "label": "ST-T Wave Abnormality"},
+        {"value": 2, "label": "Left Ventricular Hypertrophy"}
+      ]
+    },
+    {
+      "key": "thalach",
+      "name_cn": "最大心率",
+      "type": "integer",
+      "min": 50,
+      "max": 250
+    },
+    {
+      "key": "exang",
+      "name_cn": "运动诱发心绞痛",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0
+    },
+    {
+      "key": "oldpeak",
+      "name_cn": "ST段抑制数值",
+      "type": "float",
+      "min": 0.0,
+      "max": 10.0
+    },
+    {
+      "key": "slope",
+      "name_cn": "ST段坡度",
+      "type": "enum",
+      "options": [
+        {"value": 0, "label": "Downsloping"},
+        {"value": 1, "label": "Flat"},
+        {"value": 2, "label": "Upsloping"}
+      ]
+    },
+    {
+      "key": "ca",
+      "name_cn": "主要血管数",
+      "type": "integer",
+      "min": 0,
+      "max": 4,
+      "description": "透视检查中染色的主要血管数量"
+    },
+    {
+      "key": "thal",
+      "name_cn": "地中海贫血类型",
+      "type": "enum",
+      "options": [
+        {"value": 1, "label": "Normal"},
+        {"value": 2, "label": "Fixed Defect"},
+        {"value": 3, "label": "Reversable Defect"}
+      ]
+    }
+  ],
+  "target": {
+    "key": "target",
+    "name_cn": "患病风险",
+    "options": [
+      {"value": 0, "label": "No Disease (健康)"},
+      {"value": 1, "label": "Disease (患病)"}
+    ]
+  }
+}

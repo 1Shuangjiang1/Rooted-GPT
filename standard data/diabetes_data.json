@@ -1,0 +1,93 @@
+{
+  "project_name": "Diabetes_data",
+  "version": "1.0.0",
+  "dataset_source": "Pima Indians Diabetes Database",
+  "features": [
+    {
+      "key": "Pregnancies",
+      "name_cn": "怀孕次数",
+      "type": "integer",
+      "min": 0,
+      "max": 20,
+      "description": "Number of times pregnant",
+      "question_template": "请问您怀孕过几次？（如果是男性请回答0）"
+    },
+    {
+      "key": "Glucose",
+      "name_cn": "血糖浓度",
+      "type": "integer",
+      "min": 0,
+      "max": 300,
+      "unit": "mg/dL",
+      "description": "Plasma glucose concentration a 2 hours in an oral glucose tolerance test",
+      "question_template": "请问您测量的血糖浓度是多少？（葡萄糖耐量试验2小时数据）"
+    },
+    {
+      "key": "BloodPressure",
+      "name_cn": "舒张压",
+      "type": "integer",
+      "min": 0,
+      "max": 150,
+      "unit": "mm Hg",
+      "description": "Diastolic blood pressure",
+      "question_template": "请问您的舒张压（低压）是多少？"
+    },
+    {
+      "key": "SkinThickness",
+      "name_cn": "皮脂厚度",
+      "type": "integer",
+      "min": 0,
+      "max": 100,
+      "unit": "mm",
+      "description": "Triceps skin fold thickness",
+      "question_template": "您知道您的三头肌皮褶厚度吗？（如果不知道请说不知道）"
+    },
+    {
+      "key": "Insulin",
+      "name_cn": "胰岛素水平",
+      "type": "integer",
+      "min": 0,
+      "max": 900,
+      "unit": "mu U/ml",
+      "description": "2-Hour serum insulin",
+      "question_template": "您的2小时血清胰岛素数值是多少？"
+    },
+    {
+      "key": "BMI",
+      "name_cn": "体重指数 (BMI)",
+      "type": "float",
+      "min": 0.0,
+      "max": 70.0,
+      "unit": "kg/m^2",
+      "description": "Body mass index (weight in kg / height in m^2)",
+      "question_template": "请告诉我您的BMI指数，或者告知身高体重由我计算。"
+    },
+    {
+      "key": "DiabetesPedigreeFunction",
+      "name_cn": "家族病史评分",
+      "type": "float",
+      "min": 0.0,
+      "max": 3.0,
+      "description": "Diabetes pedigree function",
+      "question_template": "您的直系亲属中有多少人患有糖尿病？"
+    },
+    {
+      "key": "Age",
+      "name_cn": "年龄",
+      "type": "integer",
+      "min": 0,
+      "max": 120,
+      "unit": "岁",
+      "description": "Age (years)",
+      "question_template": "请问您的年龄是？"
+    }
+  ],
+  "target": {
+    "key": "Outcome",
+    "name_cn": "糖尿病诊断",
+    "options": [
+      {"value": 0, "label": "Negative (无糖尿病)"},
+      {"value": 1, "label": "Positive (有糖尿病)"}
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "project_name": "Cardiovascular_Disease_data",
+  "version": "1.0.0",
+  "features": [
+    {
+      "key": "age",
+      "name_cn": "年龄",
+      "type": "integer",
+      "min": 0,
+      "max": 120,
+      "unit": "years",
+      "question_template": "请问您的年龄是多少岁？"
+    },
+    {
+      "key": "gender",
+      "name_cn": "性别",
+      "type": "enum",
+      "options": [
+        {"value": 1, "label": "Female (女)"},
+        {"value": 2, "label": "Male (男)"}
+      ],
+      "question_template": "请问您的性别是？"
+    },
+    {
+      "key": "height",
+      "name_cn": "身高",
+      "type": "integer",
+      "min": 50,
+      "max": 250,
+      "unit": "cm",
+      "question_template": "您的身高是多少厘米？"
+    },
+    {
+      "key": "weight",
+      "name_cn": "体重",
+      "type": "float",
+      "min": 10.0,
+      "max": 200.0,
+      "unit": "kg",
+      "question_template": "您的体重是多少公斤？"
+    },
+    {
+      "key": "ap_hi",
+      "name_cn": "收缩压 (高压)",
+      "type": "integer",
+      "min": 60,
+      "max": 240,
+      "unit": "mmHg",
+      "question_template": "请问您的收缩压（高压）是多少？"
+    },
+    {
+      "key": "ap_lo",
+      "name_cn": "舒张压 (低压)",
+      "type": "integer",
+      "min": 30,
+      "max": 190,
+      "unit": "mmHg",
+      "question_template": "请问您的舒张压（低压）是多少？"
+    },
+    {
+      "key": "cholesterol",
+      "name_cn": "胆固醇水平",
+      "type": "enum",
+      "options": [
+        {"value": 1, "label": "Normal (正常)"},
+        {"value": 2, "label": "Above Normal (偏高)"},
+        {"value": 3, "label": "Well Above Normal (极高)"}
+      ],
+      "question_template": "您的胆固醇水平属于哪一类？（正常、偏高、极高）"
+    },
+    {
+      "key": "gluc",
+      "name_cn": "血糖水平",
+      "type": "enum",
+      "options": [
+        {"value": 1, "label": "Normal (正常)"},
+        {"value": 2, "label": "Above Normal (偏高)"},
+        {"value": 3, "label": "Well Above Normal (极高)"}
+      ],
+      "question_template": "您的血糖水平属于哪一类？（正常、偏高、极高）"
+    },
+    {
+      "key": "smoke",
+      "name_cn": "吸烟习惯",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您是否吸烟？"
+    },
+    {
+      "key": "alco",
+      "name_cn": "饮酒习惯",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您是否经常饮酒？"
+    },
+    {
+      "key": "active",
+      "name_cn": "运动习惯",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您平时是否经常进行体育活动？"
+    }
+  ],
+  "target": {
+    "key": "cardio",
+    "name_cn": "心血管疾病风险",
+    "options": [
+      {"value": 0, "label": "Healthy (健康)"},
+      {"value": 1, "label": "Risk Present (患病风险)"}
+    ]
+  }
+}
