@@ -1,0 +1,139 @@
+{
+  "type": "internal",
+  "feature": "hemo",
+  "threshold": 12.949999809265137,
+  "samples": 320,
+  "left": {
+    "type": "internal",
+    "feature": "rc",
+    "threshold": 5.650000095367432,
+    "samples": 184,
+    "left": {
+      "type": "internal",
+      "feature": "bu",
+      "threshold": 15.5,
+      "samples": 181,
+      "left": {
+        "type": "internal",
+        "feature": "pcv",
+        "threshold": 39.0,
+        "samples": 5,
+        "left": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 3,
+          "confidence": 1.0
+        },
+        "right": {
+          "type": "leaf",
+          "result": 1,
+          "samples": 2,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "pcv",
+        "threshold": 41.5,
+        "samples": 176,
+        "left": {
+          "type": "internal",
+          "feature": "sc",
+          "threshold": 0.949999988079071,
+          "samples": 171,
+          "left": {
+            "type": "internal",
+            "feature": "bu",
+            "threshold": 33.5,
+            "samples": 13,
+            "left": {
+              "type": "leaf",
+              "result": 0,
+              "samples": 12,
+              "confidence": 1.0
+            },
+            "right": {
+              "type": "leaf",
+              "result": 1,
+              "samples": 1,
+              "confidence": 1.0
+            }
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 158,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "pot",
+          "threshold": 4.150000095367432,
+          "samples": 5,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 4,
+            "confidence": 1.0
+          }
+        }
+      }
+    },
+    "right": {
+      "type": "internal",
+      "feature": "htn",
+      "threshold": 0.5,
+      "samples": 3,
+      "left": {
+        "type": "leaf",
+        "result": 1,
+        "samples": 2,
+        "confidence": 1.0
+      },
+      "right": {
+        "type": "leaf",
+        "result": 0,
+        "samples": 1,
+        "confidence": 1.0
+      },
+      "description": "Check htn <= 0.5"
+    }
+  },
+  "right": {
+    "type": "internal",
+    "feature": "sg",
+    "threshold": 1.0174999833106995,
+    "samples": 136,
+    "left": {
+      "type": "leaf",
+      "result": 0,
+      "samples": 18,
+      "confidence": 1.0
+    },
+    "right": {
+      "type": "internal",
+      "feature": "al",
+      "threshold": 1.0,
+      "samples": 118,
+      "left": {
+        "type": "leaf",
+        "result": 1,
+        "samples": 116,
+        "confidence": 1.0
+      },
+      "right": {
+        "type": "leaf",
+        "result": 0,
+        "samples": 2,
+        "confidence": 1.0
+      }
+    }
+  }
+}

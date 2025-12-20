@@ -1,0 +1,26 @@
+{
+  "user_001": {
+    "age": 60,
+    "sex": 1
+  },
+  "test_user_001": {
+    "cp": "ATA"
+  },
+  "test_user_002": {
+    "Tiredness": 1
+  },
+  "test_user_003": {
+    "id": 1,
+    "sc": "UNKNOWN"
+  },
+  "test_user_004": {
+    "Pregnancies": 6,
+    "Glucose": 148,
+    "BloodPressure": 72,
+    "SkinThickness": 35,
+    "Insulin": 0,
+    "BMI": 33.6,
+    "DiabetesPedigreeFunction": 0.627,
+    "Age": 50
+  }
+}

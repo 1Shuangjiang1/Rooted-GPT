@@ -1,0 +1,290 @@
+{
+  "type": "internal",
+  "feature": "ST_Slope",
+  "threshold": 1.5,
+  "samples": 734,
+  "left": {
+    "type": "internal",
+    "feature": "ChestPainType",
+    "threshold": 0.5,
+    "samples": 427,
+    "left": {
+      "type": "internal",
+      "feature": "Sex",
+      "threshold": 0.5,
+      "samples": 296,
+      "left": {
+        "type": "internal",
+        "feature": "Oldpeak",
+        "threshold": 1.300000011920929,
+        "samples": 42,
+        "left": {
+          "type": "internal",
+          "feature": "Age",
+          "threshold": 62.5,
+          "samples": 25,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 18,
+            "confidence": 0.5556
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 7,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "RestingBP",
+          "threshold": 116.0,
+          "samples": 17,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 1,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 16,
+            "confidence": 1.0
+          }
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "MaxHR",
+        "threshold": 175.5,
+        "samples": 254,
+        "left": {
+          "type": "internal",
+          "feature": "Cholesterol",
+          "threshold": 170.5,
+          "samples": 253,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 81,
+            "confidence": 0.9877
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 172,
+            "confidence": 0.907
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 1,
+          "confidence": 1.0
+        }
+      },
+      "description": "Check Sex <= 0.5"
+    },
+    "right": {
+      "type": "internal",
+      "feature": "Sex",
+      "threshold": 0.5,
+      "samples": 131,
+      "left": {
+        "type": "internal",
+        "feature": "RestingBP",
+        "threshold": 155.0,
+        "samples": 29,
+        "left": {
+          "type": "internal",
+          "feature": "Age",
+          "threshold": 53.5,
+          "samples": 27,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 13,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 14,
+            "confidence": 0.6429
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 1,
+          "samples": 2,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "MaxHR",
+        "threshold": 136.5,
+        "samples": 102,
+        "left": {
+          "type": "internal",
+          "feature": "ExerciseAngina",
+          "threshold": 0.5,
+          "samples": 51,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 18,
+            "confidence": 0.7222
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 33,
+            "confidence": 0.9394
+          },
+          "description": "Check ExerciseAngina <= 0.5"
+        },
+        "right": {
+          "type": "internal",
+          "feature": "ST_Slope",
+          "threshold": 0.5,
+          "samples": 51,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 6,
+            "confidence": 0.8333
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 45,
+            "confidence": 0.6222
+          },
+          "description": "Check ST_Slope <= 0.5"
+        }
+      },
+      "description": "Check Sex <= 0.5"
+    },
+    "description": "Check ChestPainType <= 0.5"
+  },
+  "right": {
+    "type": "internal",
+    "feature": "Cholesterol",
+    "threshold": 42.5,
+    "samples": 307,
+    "left": {
+      "type": "internal",
+      "feature": "FastingBS",
+      "threshold": 0.5,
+      "samples": 32,
+      "left": {
+        "type": "internal",
+        "feature": "MaxHR",
+        "threshold": 102.5,
+        "samples": 18,
+        "left": {
+          "type": "leaf",
+          "result": 1,
+          "samples": 3,
+          "confidence": 1.0
+        },
+        "right": {
+          "type": "internal",
+          "feature": "MaxHR",
+          "threshold": 155.0,
+          "samples": 15,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 13,
+            "confidence": 0.7692
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 2,
+            "confidence": 1.0
+          }
+        }
+      },
+      "right": {
+        "type": "leaf",
+        "result": 1,
+        "samples": 14,
+        "confidence": 1.0
+      }
+    },
+    "right": {
+      "type": "internal",
+      "feature": "ExerciseAngina",
+      "threshold": 0.5,
+      "samples": 275,
+      "left": {
+        "type": "internal",
+        "feature": "Oldpeak",
+        "threshold": 2.399999976158142,
+        "samples": 244,
+        "left": {
+          "type": "internal",
+          "feature": "Age",
+          "threshold": 56.5,
+          "samples": 242,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 195,
+            "confidence": 0.9692
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 47,
+            "confidence": 0.8085
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 1,
+          "samples": 2,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "ChestPainType",
+        "threshold": 0.5,
+        "samples": 31,
+        "left": {
+          "type": "internal",
+          "feature": "Oldpeak",
+          "threshold": 0.7000000178813934,
+          "samples": 23,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 13,
+            "confidence": 0.6154
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 10,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 8,
+          "confidence": 1.0
+        },
+        "description": "Check ChestPainType <= 0.5"
+      },
+      "description": "Check ExerciseAngina <= 0.5"
+    }
+  },
+  "description": "Check ST_Slope <= 1.5"
+}

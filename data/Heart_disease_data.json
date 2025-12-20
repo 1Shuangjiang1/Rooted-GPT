@@ -1,0 +1,108 @@
+{
+  "project_name": "Heart_Disease_dataset",
+  "version": "1.1.0",
+  "update_note": "Keys aligned with Decision Tree Model (Full Names)",
+  "features": [
+    {
+      "key": "Age",
+      "name_cn": "年龄",
+      "type": "integer",
+      "min": 0,
+      "max": 120,
+      "description": "患者的实际年龄"
+    },
+    {
+      "key": "Sex",
+      "name_cn": "性别",
+      "type": "enum",
+      "options": [
+        {"value": "M", "label": "Male (男)"},
+        {"value": "F", "label": "Female (女)"}
+      ],
+      "note": "Model expects 'M'/'F' string or mapped integer. Verify encoder settings."
+    },
+    {
+      "key": "ChestPainType",
+      "name_cn": "胸痛类型",
+      "type": "enum",
+      "options": [
+        {"value": "ATA", "label": "Atypical Angina (非典型心绞痛)"},
+        {"value": "NAP", "label": "Non-Anginal Pain (非心绞痛)"},
+        {"value": "ASY", "label": "Asymptomatic (无症状)"},
+        {"value": "TA", "label": "Typical Angina (典型心绞痛)"}
+      ],
+      "description": "胸痛的临床分类"
+    },
+    {
+      "key": "RestingBP",
+      "name_cn": "静息血压",
+      "type": "integer",
+      "min": 50,
+      "max": 200,
+      "unit": "mm Hg",
+      "description": "静息状态下的血压值"
+    },
+    {
+      "key": "Cholesterol",
+      "name_cn": "胆固醇",
+      "type": "integer",
+      "min": 50,
+      "max": 600,
+      "unit": "mm/dl",
+      "description": "血清胆固醇含量"
+    },
+    {
+      "key": "FastingBS",
+      "name_cn": "空腹血糖",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "description": "空腹血糖是否 > 120 mg/dl (1=是, 0=否)"
+    },
+    {
+      "key": "RestingECG",
+      "name_cn": "静息心电图结果",
+      "type": "enum",
+      "options": [
+        {"value": "Normal", "label": "Normal (正常)"},
+        {"value": "ST", "label": "ST-T Wave Abnormality (ST-T波异常)"},
+        {"value": "LVH", "label": "Left Ventricular Hypertrophy (左室肥大)"}
+      ]
+    },
+    {
+      "key": "MaxHR",
+      "name_cn": "最大心率",
+      "type": "integer",
+      "min": 60,
+      "max": 220,
+      "description": "达到的最大心率数值"
+    },
+    {
+      "key": "ExerciseAngina",
+      "name_cn": "运动诱发心绞痛",
+      "type": "boolean",
+      "true_value": "Y",
+      "false_value": "N",
+      "description": "运动时是否出现心绞痛 (Y/N)"
+    },
+    {
+      "key": "Oldpeak",
+      "name_cn": "ST段抑制数值",
+      "type": "float",
+      "min": -5.0,
+      "max": 10.0,
+      "description": "相对于休息状态，运动引起的ST段压低"
+    },
+    {
+      "key": "ST_Slope",
+      "name_cn": "ST段坡度",
+      "type": "enum",
+      "options": [
+        {"value": "Up", "label": "Upsloping (上坡)"},
+        {"value": "Flat", "label": "Flat (平坦)"},
+        {"value": "Down", "label": "Downsloping (下坡)"}
+      ],
+      "description": "运动高峰时ST段的坡度方向"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "type": "internal",
+  "feature": "ap_hi",
+  "threshold": 129.5,
+  "samples": 55008,
+  "left": {
+    "type": "internal",
+    "feature": "age",
+    "threshold": 54.5,
+    "samples": 32819,
+    "left": {
+      "type": "internal",
+      "feature": "cholesterol",
+      "threshold": 2.5,
+      "samples": 19974,
+      "left": {
+        "type": "internal",
+        "feature": "age",
+        "threshold": 44.5,
+        "samples": 19129,
+        "left": {
+          "type": "internal",
+          "feature": "cholesterol",
+          "threshold": 1.5,
+          "samples": 5844,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 5279,
+            "confidence": 0.8706
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 565,
+            "confidence": 0.7186
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "ap_hi",
+          "threshold": 119.5,
+          "samples": 13285,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 4358,
+            "confidence": 0.8031
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 8927,
+            "confidence": 0.714
+          }
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "gluc",
+        "threshold": 2.5,
+        "samples": 845,
+        "left": {
+          "type": "internal",
+          "feature": "ap_lo",
+          "threshold": 77.0,
+          "samples": 360,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 97,
+            "confidence": 0.6186
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 263,
+            "confidence": 0.7909
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "ap_hi",
+          "threshold": 117.5,
+          "samples": 485,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 109,
+            "confidence": 0.7156
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 376,
+            "confidence": 0.516
+          }
+        }
+      }
+    },
+    "right": {
+      "type": "internal",
+      "feature": "cholesterol",
+      "threshold": 2.5,
+      "samples": 12845,
+      "left": {
+        "type": "internal",
+        "feature": "age",
+        "threshold": 60.5,
+        "samples": 11508,
+        "left": {
+          "type": "internal",
+          "feature": "ap_hi",
+          "threshold": 119.0,
+          "samples": 8339,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 2099,
+            "confidence": 0.7051
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 6240,
+            "confidence": 0.5994
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "active",
+          "threshold": 0.5,
+          "samples": 3169,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 673,
+            "confidence": 0.6107
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 2496,
+            "confidence": 0.5148
+          }
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "weight",
+        "threshold": 73.5,
+        "samples": 1337,
+        "left": {
+          "type": "internal",
+          "feature": "age",
+          "threshold": 59.5,
+          "samples": 703,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 353,
+            "confidence": 0.5382
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 350,
+            "confidence": 0.6971
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "height",
+          "threshold": 185.5,
+          "samples": 634,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 630,
+            "confidence": 0.773
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 4,
+            "confidence": 1.0
+          }
+        }
+      }
+    }
+  },
+  "right": {
+    "type": "internal",
+    "feature": "ap_hi",
+    "threshold": 138.5,
+    "samples": 22189,
+    "left": {
+      "type": "internal",
+      "feature": "cholesterol",
+      "threshold": 2.5,
+      "samples": 7408,
+      "left": {
+        "type": "internal",
+        "feature": "age",
+        "threshold": 59.5,
+        "samples": 6003,
+        "left": {
+          "type": "internal",
+          "feature": "ap_lo",
+          "threshold": 89.5,
+          "samples": 4408,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 2625,
+            "confidence": 0.5272
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1783,
+            "confidence": 0.5934
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "smoke",
+          "threshold": 0.5,
+          "samples": 1595,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1452,
+            "confidence": 0.6412
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 143,
+            "confidence": 0.5175
+          }
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "gluc",
+        "threshold": 2.5,
+        "samples": 1405,
+        "left": {
+          "type": "internal",
+          "feature": "smoke",
+          "threshold": 0.5,
+          "samples": 844,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 754,
+            "confidence": 0.8395
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 90,
+            "confidence": 0.7556
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "height",
+          "threshold": 156.5,
+          "samples": 561,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 118,
+            "confidence": 0.8559
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 443,
+            "confidence": 0.7111
+          }
+        }
+      }
+    },
+    "right": {
+      "type": "internal",
+      "feature": "ap_hi",
+      "threshold": 149.5,
+      "samples": 14781,
+      "left": {
+        "type": "internal",
+        "feature": "age",
+        "threshold": 60.5,
+        "samples": 7705,
+        "left": {
+          "type": "internal",
+          "feature": "gluc",
+          "threshold": 2.5,
+          "samples": 6229,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 5602,
+            "confidence": 0.8142
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 627,
+            "confidence": 0.7592
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "height",
+          "threshold": 145.5,
+          "samples": 1476,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 18,
+            "confidence": 0.5556
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1458,
+            "confidence": 0.8498
+          }
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "gluc",
+        "threshold": 1.5,
+        "samples": 7076,
+        "left": {
+          "type": "internal",
+          "feature": "height",
+          "threshold": 156.5,
+          "samples": 5582,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1033,
+            "confidence": 0.8422
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 4549,
+            "confidence": 0.8756
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "ap_hi",
+          "threshold": 169.0,
+          "samples": 1494,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1174,
+            "confidence": 0.822
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 320,
+            "confidence": 0.8906
+          }
+        }
+      }
+    }
+  }
+}

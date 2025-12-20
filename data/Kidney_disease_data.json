@@ -1,0 +1,157 @@
+{
+  "project_name": "Kidney_Disease_data",
+  "version": "1.0.0",
+  "features": [
+    {
+      "key": "age",
+      "name_cn": "年龄",
+      "type": "integer",
+      "min": 0, "max": 100,
+      "question_template": "请问您的年龄是？"
+    },
+    {
+      "key": "bp",
+      "name_cn": "血压(舒张压)",
+      "type": "integer",
+      "min": 40, "max": 180,
+      "unit": "mm/Hg",
+      "question_template": "您的舒张压（低压）大概是多少？"
+    },
+    {
+      "key": "sg",
+      "name_cn": "尿比重",
+      "type": "enum",
+      "options": [
+        {"value": 1.005, "label": "1.005"},
+        {"value": 1.010, "label": "1.010"},
+        {"value": 1.015, "label": "1.015"},
+        {"value": 1.020, "label": "1.020"},
+        {"value": 1.025, "label": "1.025"}
+      ],
+      "question_template": "尿检报告中的尿比重（Specific Gravity）是多少？"
+    },
+    {
+      "key": "al",
+      "name_cn": "尿蛋白等级",
+      "type": "enum",
+      "options": [
+        {"value": 0, "label": "0 (正常)"},
+        {"value": 1, "label": "1+"},
+        {"value": 2, "label": "2+"},
+        {"value": 3, "label": "3+"},
+        {"value": 4, "label": "4+"},
+        {"value": 5, "label": "5+"}
+      ],
+      "question_template": "尿检中的尿蛋白（Albumin）是几个加号？"
+    },
+    {
+      "key": "su",
+      "name_cn": "尿糖等级",
+      "type": "enum",
+      "options": [
+        {"value": 0, "label": "0 (正常)"},
+        {"value": 1, "label": "1+"},
+        {"value": 2, "label": "2+"},
+        {"value": 3, "label": "3+"},
+        {"value": 4, "label": "4+"},
+        {"value": 5, "label": "5+"}
+      ]
+    },
+    {
+      "key": "rbc",
+      "name_cn": "尿红细胞",
+      "type": "enum",
+      "options": ["normal", "abnormal"],
+      "question_template": "尿检显示红细胞（RBC）是正常还是异常？"
+    },
+    {
+      "key": "bgr",
+      "name_cn": "随机血糖",
+      "type": "integer",
+      "min": 0, "max": 500,
+      "unit": "mg/dl"
+    },
+    {
+      "key": "bu",
+      "name_cn": "血尿素",
+      "type": "integer",
+      "min": 0, "max": 400,
+      "unit": "mg/dl"
+    },
+    {
+      "key": "sc",
+      "name_cn": "血肌酐",
+      "type": "float",
+      "min": 0.0, "max": 80.0,
+      "unit": "mg/dl",
+      "description": "评估肾功能的关键指标"
+    },
+    {
+      "key": "hemo",
+      "name_cn": "血红蛋白",
+      "type": "float",
+      "min": 3.0, "max": 20.0,
+      "unit": "g/dl"
+    },
+    {
+      "key": "pcv",
+      "name_cn": "红细胞压积",
+      "type": "integer",
+      "min": 10, "max": 60,
+      "unit": "%"
+    },
+    {
+      "key": "htn",
+      "name_cn": "高血压病史",
+      "type": "boolean",
+      "true_value": "yes",
+      "false_value": "no",
+      "question_template": "您已被确诊患有高血压吗？"
+    },
+    {
+      "key": "dm",
+      "name_cn": "糖尿病史",
+      "type": "boolean",
+      "true_value": "yes",
+      "false_value": "no",
+      "question_template": "您是否有糖尿病史？"
+    },
+    {
+      "key": "cad",
+      "name_cn": "冠心病史",
+      "type": "boolean",
+      "true_value": "yes",
+      "false_value": "no"
+    },
+    {
+      "key": "appet",
+      "name_cn": "食欲状况",
+      "type": "enum",
+      "options": ["good", "poor"],
+      "question_template": "您最近的食欲如何？是良好还是较差？"
+    },
+    {
+      "key": "pe",
+      "name_cn": "下肢水肿",
+      "type": "boolean",
+      "true_value": "yes",
+      "false_value": "no",
+      "question_template": "您的脚踝或腿部有水肿（浮肿）现象吗？"
+    },
+    {
+      "key": "ane",
+      "name_cn": "贫血",
+      "type": "boolean",
+      "true_value": "yes",
+      "false_value": "no"
+    }
+  ],
+  "target": {
+    "key": "classification",
+    "name_cn": "慢性肾病风险",
+    "options": [
+      {"value": "ckd", "label": "High Risk (患有慢性肾病)"},
+      {"value": "notckd", "label": "Low Risk (未患病)"}
+    ]
+  }
+}

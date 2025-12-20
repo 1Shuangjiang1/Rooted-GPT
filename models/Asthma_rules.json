@@ -1,0 +1,90 @@
+{
+  "type": "internal",
+  "feature": "Difficulty-in-Breathing",
+  "threshold": 0.5,
+  "samples": 768,
+  "left": {
+    "type": "internal",
+    "feature": "Pains",
+    "threshold": 0.5,
+    "samples": 396,
+    "left": {
+      "type": "internal",
+      "feature": "Dry-Cough",
+      "threshold": 0.5,
+      "samples": 255,
+      "left": {
+        "type": "internal",
+        "feature": "Sore-Throat",
+        "threshold": 0.5,
+        "samples": 171,
+        "left": {
+          "type": "leaf",
+          "result": 2,
+          "samples": 128,
+          "confidence": 1.0
+        },
+        "right": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 43,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "type": "leaf",
+        "result": 0,
+        "samples": 84,
+        "confidence": 1.0
+      }
+    },
+    "right": {
+      "type": "internal",
+      "feature": "Nasal-Congestion",
+      "threshold": 0.5,
+      "samples": 141,
+      "left": {
+        "type": "internal",
+        "feature": "Dry-Cough",
+        "threshold": 0.5,
+        "samples": 46,
+        "left": {
+          "type": "internal",
+          "feature": "Sore-Throat",
+          "threshold": 0.5,
+          "samples": 30,
+          "left": {
+            "type": "leaf",
+            "result": 2,
+            "samples": 24,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 6,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 16,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "type": "leaf",
+        "result": 1,
+        "samples": 95,
+        "confidence": 1.0
+      }
+    }
+  },
+  "right": {
+    "type": "leaf",
+    "result": 1,
+    "samples": 372,
+    "confidence": 1.0
+  }
+}

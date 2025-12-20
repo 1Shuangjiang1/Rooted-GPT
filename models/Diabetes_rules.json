@@ -1,0 +1,306 @@
+{
+  "type": "internal",
+  "feature": "Glucose",
+  "threshold": 127.5,
+  "samples": 614,
+  "left": {
+    "type": "internal",
+    "feature": "Age",
+    "threshold": 28.5,
+    "samples": 390,
+    "left": {
+      "type": "internal",
+      "feature": "BMI",
+      "threshold": 30.949999809265137,
+      "samples": 221,
+      "left": {
+        "type": "internal",
+        "feature": "Insulin",
+        "threshold": 48.5,
+        "samples": 119,
+        "left": {
+          "type": "internal",
+          "feature": "Insulin",
+          "threshold": 46.5,
+          "samples": 14,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 13,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 105,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "BMI",
+        "threshold": 49.10000038146973,
+        "samples": 102,
+        "left": {
+          "type": "internal",
+          "feature": "DiabetesPedigreeFunction",
+          "threshold": 0.5005000084638596,
+          "samples": 99,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 64,
+            "confidence": 0.9219
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 35,
+            "confidence": 0.7429
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "BMI",
+          "threshold": 56.14999961853027,
+          "samples": 3,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 2,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 1,
+            "confidence": 1.0
+          }
+        }
+      }
+    },
+    "right": {
+      "type": "internal",
+      "feature": "BMI",
+      "threshold": 26.350000381469727,
+      "samples": 169,
+      "left": {
+        "type": "leaf",
+        "result": 0,
+        "samples": 33,
+        "confidence": 1.0
+      },
+      "right": {
+        "type": "internal",
+        "feature": "Glucose",
+        "threshold": 94.5,
+        "samples": 136,
+        "left": {
+          "type": "internal",
+          "feature": "Pregnancies",
+          "threshold": 9.5,
+          "samples": 29,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 22,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 7,
+            "confidence": 0.7143
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "Insulin",
+          "threshold": 112.0,
+          "samples": 107,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 16,
+            "confidence": 0.875
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 91,
+            "confidence": 0.6044
+          }
+        }
+      }
+    }
+  },
+  "right": {
+    "type": "internal",
+    "feature": "BMI",
+    "threshold": 29.949999809265137,
+    "samples": 224,
+    "left": {
+      "type": "internal",
+      "feature": "Glucose",
+      "threshold": 146.5,
+      "samples": 60,
+      "left": {
+        "type": "internal",
+        "feature": "DiabetesPedigreeFunction",
+        "threshold": 0.4065000116825104,
+        "samples": 35,
+        "left": {
+          "type": "internal",
+          "feature": "DiabetesPedigreeFunction",
+          "threshold": 0.3955000042915344,
+          "samples": 22,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 21,
+            "confidence": 0.8095
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 1,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 13,
+          "confidence": 1.0
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "Age",
+        "threshold": 62.0,
+        "samples": 25,
+        "left": {
+          "type": "internal",
+          "feature": "Age",
+          "threshold": 41.0,
+          "samples": 22,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 12,
+            "confidence": 0.5833
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 10,
+            "confidence": 0.9
+          }
+        },
+        "right": {
+          "type": "leaf",
+          "result": 0,
+          "samples": 3,
+          "confidence": 1.0
+        }
+      }
+    },
+    "right": {
+      "type": "internal",
+      "feature": "Glucose",
+      "threshold": 165.5,
+      "samples": 164,
+      "left": {
+        "type": "internal",
+        "feature": "Age",
+        "threshold": 24.5,
+        "samples": 109,
+        "left": {
+          "type": "internal",
+          "feature": "Insulin",
+          "threshold": 260.0,
+          "samples": 22,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 15,
+            "confidence": 0.5333
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 7,
+            "confidence": 1.0
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "DiabetesPedigreeFunction",
+          "threshold": 0.718500018119812,
+          "samples": 87,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 68,
+            "confidence": 0.6324
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 19,
+            "confidence": 0.8947
+          }
+        }
+      },
+      "right": {
+        "type": "internal",
+        "feature": "DiabetesPedigreeFunction",
+        "threshold": 1.4275000095367432,
+        "samples": 55,
+        "left": {
+          "type": "internal",
+          "feature": "Insulin",
+          "threshold": 80.0,
+          "samples": 50,
+          "left": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 1,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 49,
+            "confidence": 0.9592
+          }
+        },
+        "right": {
+          "type": "internal",
+          "feature": "Age",
+          "threshold": 28.0,
+          "samples": 5,
+          "left": {
+            "type": "leaf",
+            "result": 1,
+            "samples": 3,
+            "confidence": 1.0
+          },
+          "right": {
+            "type": "leaf",
+            "result": 0,
+            "samples": 2,
+            "confidence": 1.0
+          }
+        }
+      }
+    }
+  }
+}

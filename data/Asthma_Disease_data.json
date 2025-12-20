@@ -1,0 +1,94 @@
+{
+  "project_name": "Asthma_Disease_data",
+  "version": "1.0.0",
+  "features": [
+    {
+      "key": "Tiredness",
+      "name_cn": "疲倦乏力",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您最近是否感到异常疲倦或乏力？"
+    },
+    {
+      "key": "Dry-Cough",
+      "name_cn": "干咳",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您是否有干咳的症状？"
+    },
+    {
+      "key": "Difficulty-in-Breathing",
+      "name_cn": "呼吸困难",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您是否感觉呼吸困难或气短？"
+    },
+    {
+      "key": "Sore-Throat",
+      "name_cn": "喉咙痛",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您的喉咙痛吗？"
+    },
+    {
+      "key": "Pains",
+      "name_cn": "胸痛或身体疼痛",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您是否感到胸痛或身体其他部位疼痛？"
+    },
+    {
+      "key": "Nasal-Congestion",
+      "name_cn": "鼻塞",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您有鼻塞的症状吗？"
+    },
+    {
+      "key": "Runny-Nose",
+      "name_cn": "流鼻涕",
+      "type": "boolean",
+      "true_value": 1,
+      "false_value": 0,
+      "question_template": "您是否流鼻涕？"
+    },
+    {
+      "key": "Age_Group",
+      "name_cn": "年龄段",
+      "type": "enum",
+      "options": [
+        {"value": "0-9", "label": "0-9岁 (儿童)"},
+        {"value": "10-19", "label": "10-19岁 (青少年)"},
+        {"value": "20-24", "label": "20-24岁 (青年)"},
+        {"value": "25-59", "label": "25-59岁 (成年)"},
+        {"value": "60+", "label": "60岁以上 (老年)"}
+      ],
+      "question_template": "请问您的年龄属于哪个阶段？"
+    },
+    {
+      "key": "Gender",
+      "name_cn": "性别",
+      "type": "enum",
+      "options": [
+        {"value": "Male", "label": "男"},
+        {"value": "Female", "label": "女"}
+      ],
+      "question_template": "请问您的性别是？"
+    }
+  ],
+  "target": {
+    "key": "Severity",
+    "name_cn": "哮喘严重程度",
+    "options": [
+      {"value": "None", "label": "No Asthma (无哮喘)"},
+      {"value": "Mild", "label": "Mild (轻度)"},
+      {"value": "Moderate", "label": "Moderate (中度)"}
+    ]
+  }
+}
